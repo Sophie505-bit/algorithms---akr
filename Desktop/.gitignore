@@ -1,0 +1,20 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+set 1/
+set 2/
+set 3/
+
+data/*.json
+data/*.jsonl
+data/*.png
+
+inspect_data.py
+inspect_data2.py
+inspect_docx.py
+.vscode/
+.idea/
+*.log
